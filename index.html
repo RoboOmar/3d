@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Interactive Particle System</title>
+    <link rel="stylesheet" href="./src/style.css">
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/",
+                "@mediapipe/tasks-vision": "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.8/+esm"
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <div id="app"></div>
+    <video id="webcam" style="position: absolute; width: 0; height: 0; opacity: 0;" autoplay playsinline></video>
+    <div id="loading">Loading AI Models...</div>
+    <div id="status"
+        style="position: absolute; top: 20px; left: 20px; color: white; background: rgba(0,0,0,0.5); padding: 10px; border-radius: 8px; pointer-events: none;">
+        <div>Gesture: <span id="gesture-name">None</span></div>
+        <div>Shape: <span id="shape-name">Sphere</span></div>
+    </div>
+    <script type="module" src="./src/main.js"></script>
+</body>
+
+</html>
